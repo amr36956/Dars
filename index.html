@@ -10,20 +10,11 @@
       --bg-indigo: #1e1b4b;
       --card-bg: rgba(30, 41, 59, 0.78);
       --border-light: rgba(255, 255, 255, 0.1);
-      --primary: #6366f1;
-      --primary-hover: #4f46e5;
-      --success: #10b981;
-      --danger: #ef4444;
-      --warning: #f59e0b;
       --text-main: #f8fafc;
       --text-muted: #94a3b8;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -31,42 +22,10 @@
       color: var(--text-main);
       min-height: 100vh;
       padding: 20px 14px;
-      position: relative;
       overflow-x: hidden;
     }
 
-    body::before, body::after {
-      content: '';
-      position: fixed;
-      border-radius: 50%;
-      z-index: -1;
-      pointer-events: none;
-    }
-
-    body::before {
-      width: 360px;
-      height: 360px;
-      background: #4f46e5;
-      opacity: 0.15;
-      top: -80px;
-      left: -80px;
-      filter: blur(60px);
-    }
-
-    body::after {
-      width: 420px;
-      height: 420px;
-      background: #ec4899;
-      opacity: 0.12;
-      bottom: -100px;
-      right: -100px;
-      filter: blur(70px);
-    }
-
-    .container {
-      max-width: 960px;
-      margin: 0 auto;
-    }
+    .container { max-width: 960px; margin: 0 auto; }
 
     .header-banner {
       background: linear-gradient(90deg, #4f46e5, #7c3aed);
@@ -77,22 +36,12 @@
       box-shadow: 0 10px 30px rgba(79, 70, 229, 0.35);
     }
 
-    .header-banner h1 {
-      font-size: 1.45rem;
-      font-weight: 700;
-      color: #ffffff;
-    }
-
-    .header-banner p {
-      font-size: 0.9rem;
-      color: #e0e7ff;
-      margin-top: 4px;
-    }
+    .header-banner h1 { font-size: 1.45rem; font-weight: 700; color: #ffffff; }
+    .header-banner p { font-size: 0.9rem; color: #e0e7ff; margin-top: 4px; }
 
     .glass-card {
       background: var(--card-bg);
       backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
       border: 1px solid var(--border-light);
       border-radius: 16px;
       padding: 18px 20px;
@@ -108,12 +57,9 @@
       border-radius: 10px;
       font-size: 14px;
       outline: none;
-      transition: border-color 0.2s;
     }
 
-    .modern-input:focus, .modern-select:focus {
-      border-color: #818cf8;
-    }
+    .modern-input:focus, .modern-select:focus { border-color: #818cf8; }
 
     .btn {
       border: none;
@@ -130,11 +76,7 @@
       gap: 6px;
     }
 
-    .btn:hover {
-      opacity: 0.92;
-      transform: translateY(-1px);
-    }
-
+    .btn:hover { opacity: 0.92; transform: translateY(-1px); }
     .btn-primary { background: linear-gradient(135deg, #4f46e5, #6366f1); }
     .btn-success { background: linear-gradient(135deg, #059669, #10b981); }
     .btn-danger  { background: linear-gradient(135deg, #dc2626, #ef4444); }
@@ -164,18 +106,8 @@
       text-align: center;
     }
 
-    .stat-label {
-      font-size: 12.5px;
-      color: var(--text-muted);
-      display: block;
-      margin-bottom: 5px;
-    }
-
-    .stat-val {
-      font-size: 19px;
-      font-weight: 700;
-      color: #ffffff;
-    }
+    .stat-label { font-size: 12.5px; color: var(--text-muted); display: block; margin-bottom: 5px; }
+    .stat-val { font-size: 19px; font-weight: 700; color: #ffffff; }
 
     .days-bar {
       display: flex;
@@ -229,16 +161,9 @@
       gap: 10px;
     }
 
-    .table-wrap {
-      overflow-x: auto;
-      margin-top: 10px;
-    }
+    .table-wrap { overflow-x: auto; margin-top: 10px; }
 
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      min-width: 620px;
-    }
+    table { width: 100%; border-collapse: collapse; min-width: 620px; }
 
     th {
       background: rgba(15, 23, 42, 0.78);
@@ -258,16 +183,21 @@
       font-size: 13.5px;
     }
 
-    tr:hover td {
-      background: rgba(255, 255, 255, 0.02);
-    }
-
     .pill {
       padding: 4px 11px;
       border-radius: 20px;
       font-size: 12px;
       font-weight: 700;
       display: inline-block;
+    }
+
+    .sync-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #10b981;
+      margin-left: 5px;
     }
 
     .hidden { display: none !important; }
@@ -278,7 +208,7 @@
 <div class="container">
   <div class="header-banner">
     <h1>✨ نظام إدارة مصاريف وحضور الدرس</h1>
-    <p>400 جنيه أسبوعياً تُقسم بالتساوي على الكل | تصفير تلقائي كل خميس الساعة 1:00 صباحاً</p>
+    <p><span class="sync-dot"></span> متصل ومباشر للجميع | 400 جنيه أسبوعياً تُقسم على الكل | تصفير كل خميس 1:00 ص</p>
   </div>
 
   <!-- شاشة تسجيل الدخول -->
@@ -295,7 +225,6 @@
   <!-- الشاشة الرئيسية -->
   <div id="appBox" class="hidden">
 
-    <!-- شريط المستخدم والتاريخ -->
     <div class="glass-card flex-between">
       <div style="display: flex; align-items: center; gap: 10px;">
         <span style="font-size: 15.5px;">أهلاً، <strong id="displayUserName" style="color: #a5b4fc;"></strong></span>
@@ -307,7 +236,6 @@
       </div>
     </div>
 
-    <!-- عرض مواعيد الدرس الأسبوعية -->
     <div class="days-bar">
       <div>
         <strong style="color: #e2e8f0;">🗓️ مواعيد الدرس:</strong>
@@ -316,7 +244,6 @@
       <span id="todayLessonStatus" style="font-size: 13px; font-weight: 700;"></span>
     </div>
 
-    <!-- بطاقات الملخص السريع -->
     <div class="stat-grid">
       <div class="stat-box">
         <span class="stat-label">عدد الأعضاء</span>
@@ -336,7 +263,6 @@
       </div>
     </div>
 
-    <!-- رسالة الحضور الجماعية من الأدمن -->
     <div id="attendanceAlert" class="alert-banner hidden">
       <div style="display: flex; align-items: center; gap: 10px;">
         <span style="font-size: 22px;">🔔</span>
@@ -348,7 +274,6 @@
       </div>
     </div>
 
-    <!-- لوحة الأدمن -->
     <div id="adminControls" class="glass-card hidden" style="border-color: rgba(99, 102, 241, 0.45);">
       <div class="flex-between" style="margin-bottom: 12px;">
         <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
@@ -362,14 +287,12 @@
         </div>
       </div>
 
-      <!-- تعديل مواعيد الدرس للأدمن فقط -->
       <div class="flex-between" style="border-top: 1px solid rgba(255,255,255,0.08); padding-top: 12px;">
         <div id="daysCheckboxes" style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center;"></div>
         <button id="saveDaysBtn" class="btn btn-primary" style="padding: 7px 14px; font-size: 12.5px;">حفظ المواعيد</button>
       </div>
     </div>
 
-    <!-- لوحة المحاسب -->
     <div id="accountantControls" class="glass-card hidden" style="border-color: rgba(245, 158, 11, 0.45);">
       <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
         <span style="font-weight: 700; color: #fcd34d;">💰 لوحة المحاسب:</span>
@@ -379,7 +302,6 @@
       </div>
     </div>
 
-    <!-- جدول الحسابات والحضور والغياب الأسبوعي -->
     <div class="glass-card">
       <div class="flex-between" style="margin-bottom: 6px;">
         <h3 style="font-size: 16px; color: #e2e8f0;">📊 كشف الحضور والغياب والمصاريف الأسبوعية (متاح للجميع)</h3>
@@ -406,7 +328,18 @@
   </div>
 </div>
 
-<script>
+<!-- مكتبة Firebase Realtime Database للربط اللحظي بين جميع الأجهزة -->
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+  import { getDatabase, ref, set, onValue } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
+
+  // ضع رابط قاعدة البيانات الخاص بك من Firebase هنا
+  const DATABASE_URL = "https://lesson-system-fbec1-default-rtdb.europe-west1.firebasedatabase.app/";
+
+  const app = initializeApp({ databaseURL: DATABASE_URL });
+  const db = getDatabase(app);
+  const sharedStateRef = ref(db, "lessonSystemState");
+
   const TOTAL_WEEKLY_POOL = 400;
   const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
 
@@ -436,23 +369,39 @@
     return cycleStart;
   }
 
-  let state = JSON.parse(localStorage.getItem('lesson_html_app_v1')) || {
+  let state = {
     cycleStart: getCurrentThursday1AM(new Date()),
     lessonDays: [6, 0, 2, 3],
     attendanceActive: false,
     members: []
   };
 
-  if (!Array.isArray(state.lessonDays)) {
-    state.lessonDays = [6, 0, 2, 3];
+  let activeUser = localStorage.getItem('lesson_live_user_v1') || null;
+  let hasInitializedFromCloud = false;
+
+  // حفظ البيانات في قاعدة البيانات المشتركة ليراها الكل فوراً
+  function saveToCloud() {
+    set(sharedStateRef, state).catch((err) => {
+      console.error("خطأ في المزامنة:", err);
+    });
   }
 
-  let activeUser = localStorage.getItem('lesson_html_user_v1') || null;
-
-  function save() {
-    localStorage.setItem('lesson_html_app_v1', JSON.stringify(state));
+  // الاستماع لأي تغيير يفعله أي عضو في أي جهاز وتحديث الشاشة فوراً
+  onValue(sharedStateRef, (snapshot) => {
+    const cloudVal = snapshot.val();
+    if (cloudVal) {
+      state = {
+        cycleStart: cloudVal.cycleStart || getCurrentThursday1AM(new Date()),
+        lessonDays: Array.isArray(cloudVal.lessonDays) ? cloudVal.lessonDays : [6, 0, 2, 3],
+        attendanceActive: Boolean(cloudVal.attendanceActive),
+        members: Array.isArray(cloudVal.members) ? cloudVal.members : []
+      };
+    } else if (!hasInitializedFromCloud) {
+      saveToCloud();
+    }
+    hasInitializedFromCloud = true;
     updateUI();
-  }
+  });
 
   function checkThursdayCycleReset() {
     const now = new Date();
@@ -467,7 +416,7 @@
         m.lastChoice = null;
         m.absenceCount = 0;
       });
-      save();
+      saveToCloud();
     }
   }
 
@@ -488,7 +437,7 @@
       me.lastChoice = 'absent';
       me.attendance = 'غائب ❌';
     }
-    save();
+    saveToCloud();
   }
 
   function handleLogin() {
@@ -508,11 +457,13 @@
         absenceCount: 0
       };
       state.members.push(member);
+      saveToCloud();
     }
+
     activeUser = name;
-    localStorage.setItem('lesson_html_user_v1', activeUser);
+    localStorage.setItem('lesson_live_user_v1', activeUser);
     input.value = '';
-    save();
+    updateUI();
   }
 
   document.getElementById('loginBtn').onclick = handleLogin;
@@ -522,7 +473,7 @@
 
   document.getElementById('switchUserBtn').onclick = () => {
     activeUser = null;
-    localStorage.removeItem('lesson_html_user_v1');
+    localStorage.removeItem('lesson_live_user_v1');
     updateUI();
   };
 
@@ -533,7 +484,7 @@
       if (m.role === 'accountant') m.role = 'member';
       if (m.name === target && m.role !== 'admin') m.role = 'accountant';
     });
-    save();
+    saveToCloud();
   };
 
   document.getElementById('saveDaysBtn').onclick = () => {
@@ -541,8 +492,8 @@
       .map(el => parseInt(el.value, 10));
     if (checked.length === 0) return alert('اختر يوماً واحداً على الأقل للدرس');
     state.lessonDays = checked;
-    save();
-    alert('تم تحديث مواعيد الدرس بنجاح!');
+    saveToCloud();
+    alert('تم تحديث مواعيد الدرس للجميع!');
   };
 
   document.getElementById('sendAttendanceBtn').onclick = () => {
@@ -551,12 +502,12 @@
       m.attendance = 'في الانتظار...';
       m.lastChoice = null;
     });
-    save();
+    saveToCloud();
   };
 
   document.getElementById('closeAttendanceBtn').onclick = () => {
     state.attendanceActive = false;
-    save();
+    saveToCloud();
   };
 
   document.getElementById('btnPresent').onclick = () => recordAttendanceChoice(true);
@@ -570,7 +521,7 @@
     if (member) {
       member.paid += val;
       document.getElementById('payAmount').value = '';
-      save();
+      saveToCloud();
     }
   };
 
@@ -584,7 +535,7 @@
       m.lastChoice = null;
       m.absenceCount = 0;
     });
-    save();
+    saveToCloud();
   };
 
   function updateUI() {
@@ -601,8 +552,8 @@
 
     const me = state.members.find(m => m.name === activeUser);
     if (!me) {
-      activeUser = null;
-      updateUI();
+      loginBox.classList.remove('hidden');
+      appBox.classList.add('hidden');
       return;
     }
 
@@ -743,3 +694,4 @@
 </script>
 </body>
 </html>
+
